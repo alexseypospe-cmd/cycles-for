@@ -2,6 +2,7 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
+
         //  Задание 1
         System.out.println("Задание 1");
         int firstFriday = 3;
@@ -110,7 +111,7 @@ public class Main {
                 charge = 100;
                 System.out.println("Устройство полностью заряжено. Текущий заряд: " + charge + " %");
                 System.out.println("Время зарядки составило " + minute + " минут");
-                
+
             }
 
     }
