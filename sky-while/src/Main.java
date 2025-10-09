@@ -110,8 +110,7 @@ public class Main {
                 charge = 100;
                 System.out.println("Устройство полностью заряжено. Текущий заряд: " + charge + " %");
                 System.out.println("Время зарядки составило " + minute + " минут");
-
-
+                
             }
 
     }
